@@ -1,0 +1,28 @@
+SABOR DE PAULO AFONSO – COMO COLOCAR NO AR (passo a passo)
+
+ARQUIVOS: index.html (o app) · supabase.sql (banco de dados) · robots.txt e sitemap.xml (Google) · este guia
+
+1) SUPABASE (onde ficam os pedidos)  – https://supabase.com
+   a) New project. Use um projeto NOVO só do Sabor (não misture com o das motos). Nome: sabor-pa.
+   b) SQL Editor > New query > cole o conteúdo de supabase.sql > Run.
+   c) Authentication > Users > Add user: crie o e-mail e a senha do lojista (é o login do Painel).
+   d) Project Settings > API: copie "Project URL" e a chave "anon public".
+      (NUNCA use a chave service_role.)
+   e) Abra o index.html, procure SB_URL='' e SB_KEY='' e cole entre as aspas. Salve.
+
+2) GITHUB (colocar no ar de graça)
+   Repositório: saborpapracalindinalva
+   Envie: index.html, robots.txt, sitemap.xml  (Add file > Upload files)
+   Settings > Pages > Branch main, pasta /(root) > Save
+   Endereço: https://ricar875.github.io/saborpapracalindinalva/
+
+3) GOOGLE (aparecer nas buscas) – https://search.google.com/search-console
+   a) Adicionar propriedade > "Prefixo do URL" > cole o endereço acima.
+   b) Verificação por "Tag HTML": copie a tag <meta name="google-site-verification"...> e cole dentro do <head> do index.html. Suba de novo e clique Verificar.
+   c) Sitemaps > adicione: sitemap.xml
+   d) Crie também o perfil gratuito no Google Meu Negócio (Sabor de Paulo Afonso) com o link do app.
+
+4) DOMÍNIO PRÓPRIO (opcional) – https://registro.br (.com.br custa cerca de R$ 40/ano)
+   GitHub > Settings > Pages > Custom domain. Depois troque o endereço nos arquivos index.html (canonical), robots.txt e sitemap.xml.
+
+5) DIVULGAR: imprima os QR Codes (Painel > Mesas QR), poste o link no Instagram e nos status do WhatsApp, e peça para cada lanchonete colocar o QR no balcão.
